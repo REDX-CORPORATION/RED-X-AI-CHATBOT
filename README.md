@@ -1,39 +1,25 @@
-# RED-X AI BASIC CHATBOT 
+# Gemini 3.5 Flash-Lite Multimodal Chat App + `agent.md` (v3)
 
-Welcome to the official **RED-X AI Basic Chatbot** – a sleek, simple, and web-based chatbot interface powered by a public API. This project aims to deliver a lightweight, fast, and user-friendly AI chat experience.
+A streaming Node.js + Express chat application powered by **Gemini 3.5 Flash-Lite** (`15 RPM`, `250,000 TPM`, `500 RPD`) with **live-reloading `agent.md` system instructions** and **image upload/paste/drag-and-drop**.
 
-🔗 **Live Page:** [https://redx-corporation.github.io/RED-X-AI-CHATBOT/](https://redx-corporation.github.io/RED-X-AI-CHATBOT/)
+## How `agent.md` Works
+- Everything inside `agent.md` in the project root is sent to Gemini as its `systemInstruction` on every turn.
+- **Zero-Restart Hot Reload:** Edit `agent.md` directly in VS Code—or click **📄 agent.md** in the top bar of the web app to edit and save it in your browser. Your next message immediately uses the updated rules.
+- **Token Awareness:** The editor shows the estimated token cost of `agent.md` so you can keep your 250K TPM budget fast and lean.
 
-## ✨ Features
-- Clean and responsive UI  
-- Real-time messaging  
-- Fast & lightweight front-end  
-- API-based GPT-like responses  
-- Mobile & desktop friendly  
+## Quick Start
 
-## 🚀 How It Works
-This chatbot uses a GET request to fetch messages from the API:
-
-```
-https://scromnyi-ai.vercel.app/chat?message=YourMessage
-```
-
-**Example:**
-```
-https://scromnyi-ai.vercel.app/chat?message=Hi
-```
-
-## 🧠 Credits
-Huge thanks to **[@scromnyi_modz](https://t.me/scromnyi-modz)** for the public API that powers this chatbot.  
-🔗 API Example: [https://scromnyi-ai.vercel.app/chat?message=Hi](https://scromnyi-ai.vercel.app/chat?message=Hi)
-
-
-
-## 🔗 Useful Links
-- 💬 Visit Chatbot Page: [https://redx-corporation.github.io/RED-X-AI-CHATBOT/](https://redx-corporation.github.io/RED-X-AI-CHATBOT/)  
-- ⚙️ API Test: [https://scromnyi-ai.vercel.app/chat?message=Hi](https://scromnyi-ai.vercel.app/chat?message=Hi)
-
-## 📄 License
-This project is Free for all to use..
-
-> 🚀 Developed and maintained by **RED-X CORPORATION**
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+2. **Add your API key:**
+   ```bash
+   cp .env.example .env
+   ```
+   Paste your Google AI Studio key into `GEMINI_API_KEY`.
+3. **Run the server:**
+   ```bash
+   npm start
+   ```
+4. Open **http://localhost:3000** and customize `agent.md`.

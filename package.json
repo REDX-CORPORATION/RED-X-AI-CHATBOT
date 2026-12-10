@@ -1,0 +1,16 @@
+{
+  "name": "gemini-3.5-flash-lite-chat",
+  "version": "3.0.0",
+  "description": "Node.js Multimodal Chat App powered by Gemini 3.5 Flash-Lite with agent.md system instructions, image upload, and RPM/TPM/RPD rate-limit protection",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
