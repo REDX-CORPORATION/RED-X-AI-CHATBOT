@@ -2,11 +2,14 @@
 
 # ✦ JituxX AI
 
+### Access: https://redx-ai-demo.vercel.app/
+
+
 **A personal AI assistant with a glass UI, live-streamed answers, image understanding, and a persona you control from one Markdown file.**
 
 *A little intelligence. A lot of possibility.*
 
-<b>Access: https://redx-ai-demo.vercel.app/ </b>
+
 
 ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-4.x-000000?logo=express&logoColor=white)
