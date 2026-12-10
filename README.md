@@ -6,6 +6,8 @@
 
 *A little intelligence. A lot of possibility.*
 
+<b>Access: https://redx-ai-demo.vercel.app/ </b>
+
 ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-4.x-000000?logo=express&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-3.5%20Flash--Lite-4285F4?logo=googlegemini&logoColor=white)
